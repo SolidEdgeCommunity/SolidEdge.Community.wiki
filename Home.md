@@ -1,3 +1,3 @@
 Welcome to the SolidEdge.Community wiki!
 
-* [NuGet Package](https://github.com/SolidEdgeCommunity/SolidEdge.Community/wiki/NuGet-Package)
+* [NuGet Package Details](https://github.com/SolidEdgeCommunity/SolidEdge.Community/wiki/NuGet-Package-Details)
