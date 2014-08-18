@@ -1,3 +1,3 @@
 Welcome to the SolidEdge.Community wiki!
 
-* [Command Line Reference](https://github.com/SolidEdgeCommunity/SolidEdge.Community/wiki/Command-Line-Reference)
+* [Package Manager Console Powershell Reference](https://github.com/SolidEdgeCommunity/SolidEdge.Community/wiki/Package-Manager-Console-Powershell-Reference)
