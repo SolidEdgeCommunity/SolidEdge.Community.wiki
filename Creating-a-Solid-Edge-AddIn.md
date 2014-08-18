@@ -5,7 +5,7 @@ The **SolidEdgeCommunity.AddIn namespace** contains community developed classes 
 * Create a .NET 4.0 or higher Class Library project.
 ![](https://raw.githubusercontent.com/SolidEdgeCommunity/SolidEdge.Community/master/media/AddInAddNewProject.png)
 * [Install SolidEdge.Community NuGet Package](https://github.com/SolidEdgeCommunity/SolidEdge.Community/wiki/Installing-NuGet-Package)
-* Create a class that inherits from the **SolidEdgeCommunity.AddIn.SolidEdgeAddIn** base class. You'll also want to provide **OnRegister()** & **OnUnregister()** static methods decorated with **ComRegisterFunction** & **ComUnregisterFunction** attributes.
+* Create a class that inherits from the **SolidEdgeCommunity.AddIn.SolidEdgeAddIn** base class. A skeleton implementation is shown below.
 ```
 namespace AddInDemo
 {
