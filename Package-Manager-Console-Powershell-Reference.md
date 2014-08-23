@@ -1,5 +1,14 @@
 The [SolidEdge.Community](http://www.nuget.org/packages/SolidEdge.Community) package imports a PowerShell script named SolidEdge.Community.psm1 into your project on startup. This script adds several console commands that aide in Solid Edge development.  To access the console inside Visual Studio. Navigate to Tools -> NuGet Package Manager -> Package Manager Console. 
 
+| Commands      | Description |
+| ------------- | ------------- |
+| [Register-SolidEdgeAddIn](#register-solidedgeaddin) | Registers an addin. |
+| [Unregister-SolidEdgeAddIn](#unregister-solidedgeaddin) | Unregisters an addin. |
+| [Set-DebugSolidEdge](#set-debugsolidedge) | Configures the project to start Solid Edge upon debugging. |
+| [Install-SolidEdgeAddInRibbonSchema](#install-solidedgeaddinribbonschema) | Adds Ribbon.xsd to project. |
+| [Start-SolidEdge](#start-solidedge) | Starts a new instance of Solid Edge. |
+| [Stop-SolidEdge](#stop-solidedge) | Terminates the active instance of Solid Edge. |
+
 ## Register-SolidEdgeAddIn
 Registers the addin for Solid Edge x86 and Solid Edge  x64 on the development machine.
 
@@ -10,7 +19,7 @@ Unregisters the addin for Solid Edge x86 and Solid Edge x64 on the development m
 
 ![](https://raw.githubusercontent.com/SolidEdgeCommunity/SolidEdge.Community/master/media/Unregister-SolidEdgeAddIn.png)
 
-## Set-DebugSolidEdge.png
+## Set-DebugSolidEdge
 Configures the selected project to start Solid Edge and debug your addin.
 
 ![](https://raw.githubusercontent.com/SolidEdgeCommunity/SolidEdge.Community/master/media/Set-DebugSolidEdge.png)
