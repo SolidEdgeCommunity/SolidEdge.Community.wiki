@@ -10,10 +10,17 @@ Unregisters the addin for Solid Edge x86 and Solid Edge x64 on the development m
 
 ![](https://raw.githubusercontent.com/SolidEdgeCommunity/SolidEdge.Community/master/media/Unregister-SolidEdgeAddIn.png)
 
-## Install-SolidEdgeAddInRibbonSchema
-Adds a Ribbon.xsd to your project. This XSD contains definitions that validate any user created Ribbon XML. The validation happens real-time in Visual Studio. If you later decide that you do not want the XSD, simply delete it from your project.
+## Unregister-SolidEdgeAddIn
+Unregisters the addin for Solid Edge x86 and Solid Edge x64 on the development machine.
 
-![](https://raw.githubusercontent.com/SolidEdgeCommunity/SolidEdge.Community/master/media/Install-SolidEdgeAddInRibbonSchema.png)
+![](https://raw.githubusercontent.com/SolidEdgeCommunity/SolidEdge.Community/master/media/Unregister-SolidEdgeAddIn.png)
+
+## Set-DebugSolidEdge.png
+Configures the selected project to start Solid Edge and debug your addin.
+
+![](https://raw.githubusercontent.com/SolidEdgeCommunity/SolidEdge.Community/master/media/Set-DebugSolidEdge.png)
+
+![](https://raw.githubusercontent.com/SolidEdgeCommunity/SolidEdge.Community/master/media/ProjectSettings-Debug.png)
 
 ## Start-SolidEdge
 Starts a new instance of Solid Edge and makes it visible to the user.
