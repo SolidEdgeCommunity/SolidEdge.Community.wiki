@@ -1,7 +1,7 @@
 The [SolidEdge.Community](http://www.nuget.org/packages/SolidEdge.Community) package imports a PowerShell script named SolidEdge.Community.psm1 into your project on startup. This script adds several console commands that aide in Solid Edge development.  To access the console inside Visual Studio. Navigate to Tools -> NuGet Package Manager -> Package Manager Console. 
 
 | Commands      | Description |
-| ----------------------------------- | ------------- |
+| -------------------------------------- | ------------- |
 | [Register-SolidEdgeAddIn](#register-solidedgeaddin) | Registers an addin. |
 | [Unregister-SolidEdgeAddIn](#unregister-solidedgeaddin) | Unregisters an addin. |
 | [Set-DebugSolidEdge](#set-debugsolidedge) | Configures the project to start Solid Edge upon debugging. |
